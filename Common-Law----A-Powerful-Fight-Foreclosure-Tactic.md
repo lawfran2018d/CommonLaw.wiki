@@ -1,0 +1,6 @@
+To comprehend the fundamentals of CCL we should initially recognize what a real lien is. As stressed out it represents a claim versus residential or commercial property. A CCL connects a lien on PROPERTY that the lienor has legal ownership of. In this circumstances, ownership does not indicate ownership of the residential or commercial property. [The Fran Haasch Law team](https://lawfran.com) comprise Common Law Liens discuss what the lienor is entitled to. If the property owner has actually been forced out from the residential or commercial property they would no longer be in legal ownership,
+
+A Common Law Lien is a service to lien residential or commercial property that the bank is attempting to foreclose on. This enables the property owner dealing with foreclosure to safeguard properties.
+
+Common Law Lien Elements 
+The greatest issue of the majority of property owners dealing with foreclosures is their financial investment in their houses. While real lots of may not have much equity today due to the fact that of the decreasing realty markets however what about years and years from now? What about those property owners who in fact do have lots and lots of equity?
